@@ -84,27 +84,4 @@ Email: shofi12sa@gmail.com
 
 ---
 
-## 📌 Short Description
-
-AI-powered study progress platform with YouTube course integration, admin control, and a Groq-based study assistant.
-
----
-
-## 🏷️ GitHub Topics
-
-react  
-nodejs  
-express  
-mongodb  
-ai  
-groq  
-youtube-api  
-learning-platform  
-study-tracker  
-fullstack  
-personal-project  
-edtech
-
----
-
 ⭐ If you find this project useful, consider giving it a star!
