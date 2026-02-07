@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
-import axios from 'axios';
+import api from '../api/axios';
 import { MessageCircle, X, Send, Loader2, Minimize2, Sparkles } from 'lucide-react';
 import Markdown from 'react-markdown';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -31,7 +31,7 @@ const StudyBuddy = () => {
         setLoading(true);
 
         try {
-            const response = await axios.post('http://localhost:3000/api/chat', { message: userMessage.text });
+            const response = await api.post('/chat', { message: userMessage.text });
             const botMessage = { role: 'bot', text: response.data.reply };
             setMessages(prev => [...prev, botMessage]);
         } catch (error) {

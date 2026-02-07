@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import axios from 'axios';
+import api from '../api/axios';
 import { useNavigate } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import { Lock, Mail } from 'lucide-react';
@@ -14,7 +14,7 @@ const Login = () => {
         e.preventDefault();
         setError('');
         try {
-            const response = await axios.post('http://localhost:3000/api/login', { email, password });
+            const response = await api.post('/login', { email, password });
             localStorage.setItem('token', response.data.token);
             localStorage.setItem('userEmail', response.data.email);
             navigate('/admin');
