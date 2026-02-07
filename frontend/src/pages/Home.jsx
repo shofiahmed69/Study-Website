@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import axios from 'axios';
+import api from '../api/axios';
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
 import CourseCard from '../components/CourseCard';
@@ -13,7 +13,7 @@ const Home = () => {
     useEffect(() => {
         const fetchCourses = async () => {
             try {
-                const response = await axios.get('http://localhost:3000/api/products');
+                const response = await api.get('/products');
                 setCourses(response.data);
             } catch (error) {
                 console.error("Error fetching courses:", error);

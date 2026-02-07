@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import axios from 'axios';
+import api from '../api/axios';
 import Navbar from '../components/Navbar';
 import { Plus, Youtube, Save, Loader2 } from 'lucide-react';
 
@@ -41,7 +42,7 @@ const Admin = () => {
                 price: Number(formData.price),
                 quantity: Number(formData.quantity)
             };
-            await axios.post('http://localhost:3000/api/products', payload);
+            await api.post('/products', payload);
             setMessage('Course created successfully!');
             setFormData({
                 name: '',
